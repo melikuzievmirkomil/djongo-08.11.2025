@@ -1,0 +1,16 @@
+{
+   "1": {
+      "seria": "1111",
+      "password": 2992,
+      "owner": "Jamolov Ali Vali o'g'li",
+      "balance": 5000000,
+      "phone": null
+   },
+   "2": {
+      "seria": "2222",
+      "password": 1991,
+      "owner": "Asadov Vali Ali o'g'li",
+      "balance": 8500000,
+      "phone": null
+   }
+}
